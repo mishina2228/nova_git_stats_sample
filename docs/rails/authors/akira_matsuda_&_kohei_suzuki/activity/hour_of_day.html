@@ -107,9 +107,9 @@ body { padding-top: 60px; }
 <tr>
 <th>Commits</th>
 <td>53</td>
-<td>49</td>
-<td>33</td>
-<td>43</td>
+<td>51</td>
+<td>34</td>
+<td>44</td>
 <td>53</td>
 <td>37</td>
 <td>43</td>
@@ -118,14 +118,14 @@ body { padding-top: 60px; }
 <td>32</td>
 <td>36</td>
 <td>48</td>
-<td>46</td>
+<td>47</td>
 <td>53</td>
 <td>69</td>
 <td>56</td>
 <td>65</td>
 <td>90</td>
 <td>88</td>
-<td>67</td>
+<td>68</td>
 <td>62</td>
 <td>57</td>
 <td>79</td>
@@ -133,11 +133,11 @@ body { padding-top: 60px; }
 </tr>
 <tr>
 <th>Percentage</th>
-<td>4.2</td>
-<td>3.9</td>
-<td>2.6</td>
+<td>4.1</td>
+<td>4.0</td>
+<td>2.7</td>
 <td>3.4</td>
-<td>4.2</td>
+<td>4.1</td>
 <td>2.9</td>
 <td>3.4</td>
 <td>1.9</td>
@@ -145,12 +145,12 @@ body { padding-top: 60px; }
 <td>2.5</td>
 <td>2.8</td>
 <td>3.8</td>
-<td>3.6</td>
-<td>4.2</td>
+<td>3.7</td>
+<td>4.1</td>
 <td>5.4</td>
 <td>4.4</td>
 <td>5.1</td>
-<td>7.1</td>
+<td>7.0</td>
 <td>6.9</td>
 <td>5.3</td>
 <td>4.9</td>
@@ -163,7 +163,7 @@ body { padding-top: 60px; }
         (function() {
 
           window.addEventListener('load', function() {
-                    var options = { "title": { "text": "" },"legend": { "enabled": false },"xAxis": { "title": { "text": "Hour" },"categories": "0..23" },"yAxis": { "title": { "text": "Commits" },"labels": {  } },"tooltip": { "enabled": true },"credits": { "enabled": false },"plotOptions": { "areaspline": {  } },"chart": { "defaultSeriesType": "line","renderTo": "charts.activity_by_hour","type": "column" },"subtitle": {  },"series": [{ "name": "Commits by hour","data": [ 53,49,33,43,53,37,43,24,29,32,36,48,46,53,69,56,65,90,88,67,62,57,79,60 ] }] };
+                    var options = { "title": { "text": "" },"legend": { "enabled": false },"xAxis": { "title": { "text": "Hour" },"categories": "0..23" },"yAxis": { "title": { "text": "Commits" },"labels": {  } },"tooltip": { "enabled": true },"credits": { "enabled": false },"plotOptions": { "areaspline": {  } },"chart": { "defaultSeriesType": "line","renderTo": "charts.activity_by_hour","type": "column" },"subtitle": {  },"series": [{ "name": "Commits by hour","data": [ 53,51,34,44,53,37,43,24,29,32,36,48,47,53,69,56,65,90,88,68,62,57,79,60 ] }] };
         
         window.chart_charts.activity_by_hour = new Highcharts.Chart(options);
 
