@@ -92,7 +92,7 @@ body { padding-top: 60px; }
 <td>132</td>
 <td>132</td>
 <td>154</td>
-<td>205</td>
+<td>207</td>
 <td>204</td>
 <td>294</td>
 <td>157</td>
@@ -101,9 +101,9 @@ body { padding-top: 60px; }
 <th>Percentage</th>
 <td>10.3</td>
 <td>10.3</td>
-<td>12.1</td>
-<td>16.0</td>
-<td>16.0</td>
+<td>12.0</td>
+<td>16.2</td>
+<td>15.9</td>
 <td>23.0</td>
 <td>12.3</td>
 </tr>
@@ -112,7 +112,7 @@ body { padding-top: 60px; }
         (function() {
 
           window.addEventListener('load', function() {
-                    var options = { "title": { "text": "" },"legend": { "enabled": false },"xAxis": { "title": { "text": "Day" },"categories": [ "Sun","Mon","Tue","Wed","Thu","Fri","Sat" ] },"yAxis": { "title": { "text": "Commits" },"labels": {  } },"tooltip": { "enabled": true },"credits": { "enabled": false },"plotOptions": { "areaspline": {  } },"chart": { "defaultSeriesType": "line","renderTo": "charts.activity_by_wday","type": "column" },"subtitle": {  },"series": [{ "name": "Commits by day of week","data": [ 132,132,154,205,204,294,157 ] }] };
+                    var options = { "title": { "text": "" },"legend": { "enabled": false },"xAxis": { "title": { "text": "Day" },"categories": [ "Sun","Mon","Tue","Wed","Thu","Fri","Sat" ] },"yAxis": { "title": { "text": "Commits" },"labels": {  } },"tooltip": { "enabled": true },"credits": { "enabled": false },"plotOptions": { "areaspline": {  } },"chart": { "defaultSeriesType": "line","renderTo": "charts.activity_by_wday","type": "column" },"subtitle": {  },"series": [{ "name": "Commits by day of week","data": [ 132,132,154,207,204,294,157 ] }] };
         
         window.chart_charts.activity_by_wday = new Highcharts.Chart(options);
 

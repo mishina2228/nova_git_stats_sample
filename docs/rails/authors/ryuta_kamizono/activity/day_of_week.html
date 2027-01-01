@@ -89,22 +89,22 @@ body { padding-top: 60px; }
 </tr>
 <tr>
 <th>Commits</th>
-<td>541</td>
-<td>664</td>
-<td>607</td>
-<td>590</td>
-<td>530</td>
-<td>595</td>
-<td>428</td>
+<td>558</td>
+<td>693</td>
+<td>637</td>
+<td>643</td>
+<td>579</td>
+<td>624</td>
+<td>450</td>
 </tr>
 <tr>
 <th>Percentage</th>
-<td>13.7</td>
-<td>16.8</td>
-<td>15.3</td>
+<td>13.3</td>
+<td>16.6</td>
+<td>15.2</td>
+<td>15.4</td>
+<td>13.8</td>
 <td>14.9</td>
-<td>13.4</td>
-<td>15.0</td>
 <td>10.8</td>
 </tr>
 </table>
@@ -112,7 +112,7 @@ body { padding-top: 60px; }
         (function() {
 
           window.addEventListener('load', function() {
-                    var options = { "title": { "text": "" },"legend": { "enabled": false },"xAxis": { "title": { "text": "Day" },"categories": [ "Sun","Mon","Tue","Wed","Thu","Fri","Sat" ] },"yAxis": { "title": { "text": "Commits" },"labels": {  } },"tooltip": { "enabled": true },"credits": { "enabled": false },"plotOptions": { "areaspline": {  } },"chart": { "defaultSeriesType": "line","renderTo": "charts.activity_by_wday","type": "column" },"subtitle": {  },"series": [{ "name": "Commits by day of week","data": [ 541,664,607,590,530,595,428 ] }] };
+                    var options = { "title": { "text": "" },"legend": { "enabled": false },"xAxis": { "title": { "text": "Day" },"categories": [ "Sun","Mon","Tue","Wed","Thu","Fri","Sat" ] },"yAxis": { "title": { "text": "Commits" },"labels": {  } },"tooltip": { "enabled": true },"credits": { "enabled": false },"plotOptions": { "areaspline": {  } },"chart": { "defaultSeriesType": "line","renderTo": "charts.activity_by_wday","type": "column" },"subtitle": {  },"series": [{ "name": "Commits by day of week","data": [ 558,693,637,643,579,624,450 ] }] };
         
         window.chart_charts.activity_by_wday = new Highcharts.Chart(options);
 
